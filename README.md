@@ -2,7 +2,7 @@ Open jobs from employers' own career sites, updated daily by Applystead.
 
 # Summer 2027 internships
 
-Internship and co-op roles, newest first. 200+ jobs, updated 2026-12-26, from [Applystead](https://applystead.com/lists/internships?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships).
+Internship and co-op roles, newest first. 200+ jobs, updated 2026-12-27, from [Applystead](https://applystead.com/lists/internships?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships).
 
 | Company | Role | Location | Posted | Pay | Apply |
 | --- | --- | --- | --- | --- | --- |
